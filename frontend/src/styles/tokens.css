@@ -1,0 +1,55 @@
+:root {
+  /* MediBot AI Light Theme Design Tokens */
+  --bg-primary: #f7faf9;
+  --bg-card: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eff5f3;
+  --accent-primary: #087f70;
+  --accent-primary-hover: #06685c;
+  --accent-secondary: #e8f4f1;
+  --accent-foreground: #ffffff;
+  --text-primary: #17332f;
+  --text-secondary: #72827e;
+  --border-color: #e4ece9;
+
+  /* Semantic Status Tokens */
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #991b1b;
+  --danger-accent: #dc2626;
+  --warning-bg: #fffbeb;
+  --warning-border: #fde68a;
+  --warning-text: #92400e;
+  --success-text: #087f70;
+
+  /* Radii & Spacing */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+}
+
+.dark {
+  /* MediBot AI Dark Theme Design Tokens */
+  --bg-primary: #101b19;
+  --bg-card: #182622;
+  --bg-elevated: #1e2f2a;
+  --bg-subtle: #14221e;
+  --accent-primary: #39b9a2;
+  --accent-primary-hover: #49c7b1;
+  --accent-secondary: #213a33;
+  --accent-foreground: #0d1a18;
+  --text-primary: #ecf5f2;
+  --text-secondary: #9aafa8;
+  --border-color: #2b4039;
+
+  /* Semantic Status Tokens */
+  --danger-bg: rgba(127, 29, 29, 0.28);
+  --danger-border: rgba(248, 113, 113, 0.35);
+  --danger-text: #fecaca;
+  --danger-accent: #f87171;
+  --warning-bg: rgba(120, 53, 15, 0.28);
+  --warning-border: rgba(251, 191, 36, 0.35);
+  --warning-text: #fde68a;
+  --success-text: #39b9a2;
+}
